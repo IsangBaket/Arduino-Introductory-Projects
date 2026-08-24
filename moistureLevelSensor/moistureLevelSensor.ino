@@ -1,4 +1,5 @@
 // Define the pins
+//added buzzer function
 int sensorPin = A0;
 int ledPin = 7;
 int buzzer = 9;
@@ -10,7 +11,7 @@ void setup() {
   // Initialize serial communication at 9600 baud rate
   Serial.begin(9600);
   
-  // Initialize the LED pin as an output
+  // Initialize the LED and buzzer pin as an output
   pinMode(ledPin, OUTPUT);
   pinMode(buzzer, OUTPUT);
 }
@@ -33,7 +34,7 @@ void loop() {
     digitalWrite(buzzer, LOW);
     delay(100);
   } else {
-    // Turn the LED off
+    // Turn the LED and buzzer off
     digitalWrite(ledPin, LOW);
   }
   
